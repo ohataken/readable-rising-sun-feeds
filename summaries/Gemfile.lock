@@ -23,8 +23,8 @@ GEM
     rainbow (3.1.1)
     rake (13.4.2)
     regexp_parser (2.13.1)
-    rexml (3.4.4)
-    rss (0.3.3)
+    rexml (3.4.7)
+    rss (0.3.4)
       rexml
     rubocop (1.91.0)
       json (>= 2.3)
